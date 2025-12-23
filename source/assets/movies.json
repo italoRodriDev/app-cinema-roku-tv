@@ -1,0 +1,147 @@
+[
+  {
+    "title": "Duna: Parte 2",
+    "cinema": "Cinemark",
+    "poster": "https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg",
+    "overview": "Paul Atreides se une aos Fremen em busca de vingança.",
+    "duration": "2h 46min",
+    "rating": "12",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Godzilla vs Kong",
+    "cinema": "UCI Cinemas",
+    "poster": "https://image.tmdb.org/t/p/w500/pgqgaUx1cJb5oZQQ5v0tNARCeBp.jpg",
+    "overview": "Os titãs colidem em uma batalha épica.",
+    "duration": "1h 55min",
+    "rating": "12",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Kung Fu Panda 4",
+    "cinema": "Cinépolis",
+    "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+    "overview": "Po retorna para uma nova aventura inesperada.",
+    "duration": "1h 34min",
+    "rating": "L",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Furiosa: Uma Saga Mad Max",
+    "cinema": "UCI Cinemas",
+    "poster": "https://image.tmdb.org/t/p/w500/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+    "overview": "A origem da lendária guerreira Furiosa.",
+    "duration": "2h 28min",
+    "rating": "16",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Oppenheimer",
+    "cinema": "Cinépolis",
+    "poster": "https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg",
+    "overview": "A história do criador da bomba atômica.",
+    "duration": "3h 00min",
+    "rating": "16",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Missão: Impossível – Acerto de Contas",
+    "cinema": "Cinemark",
+    "poster": "https://image.tmdb.org/t/p/w500/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+    "overview": "Ethan Hunt enfrenta sua missão mais perigosa.",
+    "duration": "2h 43min",
+    "rating": "14",
+    "buyUrl": "https://www.ingresso.com"
+  },
+
+  {
+    "title": "Aquaman e o Reino Perdido",
+    "cinema": "UCI Cinemas",
+    "poster": "https://image.tmdb.org/t/p/w500/7lTnXOy0iNtBAdRP3TZvaKJ77F6.jpg",
+    "overview": "Aquaman enfrenta uma nova ameaça submarina.",
+    "duration": "2h 04min",
+    "rating": "12",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Wonka",
+    "cinema": "Cinépolis",
+    "poster": "https://image.tmdb.org/t/p/w500/qhb1qOilapbapxWQn9jtRCMwXJF.jpg",
+    "overview": "A origem do maior chocolateiro do mundo.",
+    "duration": "1h 56min",
+    "rating": "L",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Napoleão",
+    "cinema": "Cinemark",
+    "poster": "https://image.tmdb.org/t/p/w500/jE5o7y9K6pZtWNNz1O34Kf9G8EJ.jpg",
+    "overview": "A ascensão e queda de Napoleão Bonaparte.",
+    "duration": "2h 38min",
+    "rating": "16",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Jogos Vorazes: A Cantiga dos Pássaros",
+    "cinema": "UCI Cinemas",
+    "poster": "https://image.tmdb.org/t/p/w500/mBaXZ95R2OxueZhvQbcEWy2DqyO.jpg",
+    "overview": "A juventude do presidente Snow.",
+    "duration": "2h 37min",
+    "rating": "14",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Homem-Aranha: Através do Aranhaverso",
+    "cinema": "Cinépolis",
+    "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+    "overview": "Miles Morales retorna em uma aventura multiversal.",
+    "duration": "2h 20min",
+    "rating": "L",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "As Marvels",
+    "cinema": "Cinemark",
+    "poster": "https://image.tmdb.org/t/p/w500/Ag3D9qXjhJ2FUkrlJ0Cv1pgxqYQ.jpg",
+    "overview": "Capitã Marvel se une a novas heroínas.",
+    "duration": "1h 45min",
+    "rating": "12",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Five Nights at Freddy’s",
+    "cinema": "UCI Cinemas",
+    "poster": "https://image.tmdb.org/t/p/w500/4dKRTUylqwXJQMW6zqF3iZsZpE2.jpg",
+    "overview": "Um terror baseado no famoso jogo.",
+    "duration": "1h 50min",
+    "rating": "14",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Trolls 3",
+    "cinema": "Cinépolis",
+    "poster": "https://image.tmdb.org/t/p/w500/bkpPTZUdq31UGDovmszsg2CchiI.jpg",
+    "overview": "Os Trolls retornam em uma nova aventura musical.",
+    "duration": "1h 31min",
+    "rating": "L",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "The Batman",
+    "cinema": "Cinemark",
+    "poster": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+    "overview": "Batman investiga crimes em Gotham.",
+    "duration": "2h 56min",
+    "rating": "14",
+    "buyUrl": "https://www.ingresso.com"
+  },
+  {
+    "title": "Matrix Resurrections",
+    "cinema": "UCI Cinemas",
+    "poster": "https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+    "overview": "Neo retorna ao mundo da Matrix.",
+    "duration": "2h 28min",
+    "rating": "14",
+    "buyUrl": "https://www.ingresso.com"
+  }
+]

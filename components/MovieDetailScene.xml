@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="MovieDetailScene" extends="Scene">
+  <script type="text/brightscript" uri="pkg:/components/MovieDetailScene.brs" />
+
+  <interface>
+    <field id="movie" type="node" />
+  </interface>
+
+  <children>
+    <Poster
+      id="poster"
+      width="300"
+      height="450"
+      translation="[80,80]"
+    />
+
+    <Label id="title" translation="[420,80]" font="font:LargeBoldSystemFont" />
+    <Label id="overview" translation="[420,140]" width="700" numLines="6" />
+    <Poster id="qr" width="250" height="250" translation="[420,320]" />
+    <Label text="Escaneie para comprar o ingresso"
+      translation="420, 590" />
+
+  </children>
+</component>
